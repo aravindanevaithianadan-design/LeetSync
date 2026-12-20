@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/2256-minimum-average-difference) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -159,10 +160,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/2104-sum-of-subarray-ranges) |
 ## Matrix
 |  |
 | ------- |
