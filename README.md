@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/0319-bulb-switcher) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -196,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
