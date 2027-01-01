@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/0278-first-bad-version) |
 | [3312-sorted-gcd-pair-queries](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -206,4 +207,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aravindanevaithianadan-design/LeetSync/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
